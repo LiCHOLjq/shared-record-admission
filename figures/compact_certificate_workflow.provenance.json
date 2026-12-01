@@ -1,0 +1,15 @@
+{
+  "purpose": "Layout-only explanatory schematic derivative. No new experimental observations.",
+  "source": "compact_certificate_workflow.source.json",
+  "source_sha256": "b072085fa409a7e1aab45c32e8a9eb934b6b63e76c0c5450dc8807af59666c13",
+  "font_sizes_pt": [
+    8,
+    9,
+    11
+  ],
+  "png_dpi": 220,
+  "pdf": "vector",
+  "script": "scripts/plot_manuscript_layout.py",
+  "script_sha256": "af05fa0e484197423fc073a9095d9f26c3d51c0ece1bea9744696f65f5f979d2",
+  "details": "Horizontal reflow of all original workflow stages and concepts; label fonts 8 and 9pt."
+}

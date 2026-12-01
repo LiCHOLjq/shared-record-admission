@@ -1,0 +1,21 @@
+{
+  "purpose": "Layout derivative only; data and scientific interpretation unchanged.",
+  "source_csv": "compact_search_bounds.csv",
+  "source_sha256": "efb7e2eb4e4a810f374d70042f62fd7bad79fe81b1fa545730fd475cf58ce6d5",
+  "rows": 48,
+  "layout": "one row by four graph panels",
+  "font_sizes_pt": {
+    "titles": 9,
+    "labels": 8.5,
+    "ticks": 8
+  },
+  "figure_inches": [
+    7.1,
+    2.55
+  ],
+  "png_dpi": 220,
+  "pdf": "vector",
+  "script": "scripts/plot_manuscript_layout.py",
+  "script_sha256": "af05fa0e484197423fc073a9095d9f26c3d51c0ece1bea9744696f65f5f979d2",
+  "details": "All 48 lower/original-upper/enhanced-upper triplets retained. Original marker and line encodings; displayed x ticks thinned, all panel observations plotted."
+}

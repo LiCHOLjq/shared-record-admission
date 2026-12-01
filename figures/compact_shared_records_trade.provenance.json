@@ -1,0 +1,15 @@
+{
+  "purpose": "Layout-only explanatory schematic derivative. No new experimental observations.",
+  "source": "compact_shared_records_trade.source.json",
+  "source_sha256": "5a182f7359ddb39edec4f154ab4b440e77e107c82d1e4df1f54655d487ee3734",
+  "font_sizes_pt": [
+    8,
+    9,
+    11
+  ],
+  "png_dpi": 220,
+  "pdf": "vector",
+  "script": "scripts/plot_manuscript_layout.py",
+  "script_sha256": "af05fa0e484197423fc073a9095d9f26c3d51c0ece1bea9744696f65f5f979d2",
+  "details": "Original four-request witness and illustrative shared records retained exactly. Compact vertical arrangement; no fonts reduced."
+}

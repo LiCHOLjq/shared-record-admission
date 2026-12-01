@@ -1,0 +1,49 @@
+graph,display_graph,selected_panel,archive_index,lower,original_upper,enhanced_upper,clique_search_status,upper_search_status
+1138_bus.tar.gz,1138-bus,1,5,2,2,2,complete,bounds_met
+1138_bus.tar.gz,1138-bus,2,15,4,7,6,complete,complete
+1138_bus.tar.gz,1138-bus,3,24,3,3,3,complete,bounds_met
+1138_bus.tar.gz,1138-bus,4,33,4,4,4,complete,bounds_met
+1138_bus.tar.gz,1138-bus,5,43,4,4,4,complete,bounds_met
+1138_bus.tar.gz,1138-bus,6,52,3,6,5,complete,complete
+1138_bus.tar.gz,1138-bus,7,61,4,7,6,complete,complete
+1138_bus.tar.gz,1138-bus,8,71,2,2,2,complete,bounds_met
+1138_bus.tar.gz,1138-bus,9,80,2,2,2,complete,bounds_met
+1138_bus.tar.gz,1138-bus,10,89,4,8,5,complete,complete
+1138_bus.tar.gz,1138-bus,11,99,2,4,2,complete,bounds_met
+1138_bus.tar.gz,1138-bus,12,108,2,2,2,complete,bounds_met
+USAir97.tar.gz,US Air,1,2,2,3,3,complete,complete
+USAir97.tar.gz,US Air,2,5,3,4,4,complete,complete
+USAir97.tar.gz,US Air,3,7,4,8,4,complete,bounds_met
+USAir97.tar.gz,US Air,4,10,3,11,7,complete,complete
+USAir97.tar.gz,US Air,5,13,3,8,6,complete,complete
+USAir97.tar.gz,US Air,6,15,2,3,2,complete,bounds_met
+USAir97.tar.gz,US Air,7,18,1,1,1,complete,bounds_met
+USAir97.tar.gz,US Air,8,21,4,5,4,complete,bounds_met
+USAir97.tar.gz,US Air,9,23,1,1,1,complete,bounds_met
+USAir97.tar.gz,US Air,10,26,1,1,1,complete,bounds_met
+USAir97.tar.gz,US Air,11,29,3,4,4,complete,complete
+USAir97.tar.gz,US Air,12,31,1,1,1,complete,bounds_met
+bcsstk18.tar.gz,BCS stiffness,1,50,3,4,4,complete,complete
+bcsstk18.tar.gz,BCS stiffness,2,150,5,8,7,complete,complete
+bcsstk18.tar.gz,BCS stiffness,3,249,2,2,2,complete,bounds_met
+bcsstk18.tar.gz,BCS stiffness,4,348,4,10,9,complete,complete
+bcsstk18.tar.gz,BCS stiffness,5,448,3,4,4,complete,complete
+bcsstk18.tar.gz,BCS stiffness,6,547,4,4,4,complete,bounds_met
+bcsstk18.tar.gz,BCS stiffness,7,647,4,6,5,complete,complete
+bcsstk18.tar.gz,BCS stiffness,8,746,4,9,6,complete,complete
+bcsstk18.tar.gz,BCS stiffness,9,846,4,6,5,complete,complete
+bcsstk18.tar.gz,BCS stiffness,10,945,4,8,5,complete,complete
+bcsstk18.tar.gz,BCS stiffness,11,1044,4,9,6,complete,complete
+bcsstk18.tar.gz,BCS stiffness,12,1144,1,1,1,complete,bounds_met
+ca-GrQc.tar.gz,Collaboration,1,22,4,6,6,complete,complete
+ca-GrQc.tar.gz,Collaboration,2,66,4,6,6,complete,complete
+ca-GrQc.tar.gz,Collaboration,3,109,6,17,12,complete,complete
+ca-GrQc.tar.gz,Collaboration,4,153,5,6,6,complete,complete
+ca-GrQc.tar.gz,Collaboration,5,197,5,12,10,complete,complete
+ca-GrQc.tar.gz,Collaboration,6,240,5,6,6,complete,complete
+ca-GrQc.tar.gz,Collaboration,7,284,6,13,9,complete,complete
+ca-GrQc.tar.gz,Collaboration,8,327,5,9,8,complete,complete
+ca-GrQc.tar.gz,Collaboration,9,371,4,5,5,complete,complete
+ca-GrQc.tar.gz,Collaboration,10,415,2,2,2,complete,bounds_met
+ca-GrQc.tar.gz,Collaboration,11,458,1,1,1,complete,bounds_met
+ca-GrQc.tar.gz,Collaboration,12,502,4,5,4,complete,bounds_met

@@ -99,5 +99,54 @@
   "historical_search_protocol_sha256": "eec60888f80010ceef6ceaa896b381c1d98b2285ae24c75a2eab38d8b786c7eb",
   "public_search_protocol_sha256": "9031af1dde7567119b551064aab1f7f5a836fecdfeb161e3fa7faaadffe1319e",
   "input_distribution": "Third-party archives omitted; official download URLs and exact archived digests supplied.",
-  "licensing": "No new license is asserted; consult RIGHTS.md."
+  "licensing": "No new license is asserted; consult RIGHTS.md.",
+  "layout_extension": {
+    "purpose": "Compact manuscript figure layouts; scientific records and earlier plots retained unchanged.",
+    "script": "scripts/plot_manuscript_layout.py",
+    "script_sha256": "af05fa0e484197423fc073a9095d9f26c3d51c0ece1bea9744696f65f5f979d2",
+    "source_layout_script_sha256": "577ea60a14ed2a5481d5aa8728716ebc2c206984f067d19cc860aacc6734f6f4",
+    "adaptations": [
+      "Resolve all sources inside the public repository.",
+      "Replace private manuscript identifiers and venue-specific filenames with neutral compact names.",
+      "Use public frozen scientific CSVs and a path-normalized explanatory source JSON.",
+      "Record public script hashes and actual PNG resolution."
+    ],
+    "input_sources": [
+      "figures/search_bounds.csv",
+      "figures/large_bounds.csv",
+      "figures/shared_records_example.json"
+    ],
+    "scientific_records_changed": false,
+    "inputs_sha256": {
+      "figures/search_bounds.csv": "efb7e2eb4e4a810f374d70042f62fd7bad79fe81b1fa545730fd475cf58ce6d5",
+      "figures/large_bounds.csv": "f31923fd66404c75e055fa3a417dc2ca9ccf991ee5cf94de6160b5dd237f4bb8",
+      "figures/shared_records_example.json": "06b74f23b42a8efdd7102cc7807e8aac543d4354b497ee5c0edcb3230e96c4ff"
+    },
+    "outputs_sha256": {
+      "figures/compact_certificate_workflow.pdf": "909402c31ff8b2f63d2fa3b33a0512b20bf010f1c43a912edc4fffba20925f3f",
+      "figures/compact_certificate_workflow.png": "a03a5eb73317355b825ef871d690cbdda1583e7d55621cbfff6812b783ac91c4",
+      "figures/compact_certificate_workflow.provenance.json": "1d2802d278d4c785f641243878e0f65628f446bb79aad6e91c71b79bc08b8024",
+      "figures/compact_certificate_workflow.source.json": "b072085fa409a7e1aab45c32e8a9eb934b6b63e76c0c5450dc8807af59666c13",
+      "figures/compact_large_bounds.csv": "f31923fd66404c75e055fa3a417dc2ca9ccf991ee5cf94de6160b5dd237f4bb8",
+      "figures/compact_large_bounds.pdf": "937f240a2c67ed08c9c9cb4a45558a8da41fc2510532c5f37ecf17c23546de4b",
+      "figures/compact_large_bounds.png": "f7941f0b2acba17dce29980da157a7f69fc48cae848a23303f7271e04ecee3ec",
+      "figures/compact_large_bounds.provenance.json": "ff1ad95c341179f128996dd9c604d467472fbd58a672ae41cb833b2182358cf2",
+      "figures/compact_layout_notes.md": "c9aa78ee88c99f2ef55bc35e90ebb4a2bfd620cb89dda08fe48f6948a2c03798",
+      "figures/compact_search_bounds.csv": "efb7e2eb4e4a810f374d70042f62fd7bad79fe81b1fa545730fd475cf58ce6d5",
+      "figures/compact_search_bounds.pdf": "50bacbd5e48b5594160336878259e027c2cfd7cf53021a776aa99d1539d8936e",
+      "figures/compact_search_bounds.png": "7bd6125d6cfa8d7fe245c75ccf638bd2cc0a62e566f682344a9572d4ef7f7ecb",
+      "figures/compact_search_bounds.provenance.json": "bd877b45ed836eb5d5e267bf683e2202777e94d580a9a15a2fcaddae1581471d",
+      "figures/compact_shared_records_trade.pdf": "79edca316024445f866665d0cf681b5f6ae01e9e2fc64db98d281ac05c61b3dd",
+      "figures/compact_shared_records_trade.png": "22802a98ef770ad77b51d8cb38447eb422ab969878bf5cc87fe8dfeb3875b412",
+      "figures/compact_shared_records_trade.provenance.json": "505c9ed37a96c0376fcbcb6712c1abe85be080c102163e83e2d9c1d1bd7f2b65",
+      "figures/compact_shared_records_trade.source.json": "5a182f7359ddb39edec4f154ab4b440e77e107c82d1e4df1f54655d487ee3734"
+    },
+    "png_pixel_comparison_to_source_layout": {
+      "search_bounds": true,
+      "large_bounds": true,
+      "shared_records_trade": true,
+      "certificate_workflow": true
+    },
+    "layout_only_verification": "Public script ran successfully; all four PNGs are pixel-identical to the final source layouts. Frozen scientific and verification records are unchanged from the published repository."
+  }
 }

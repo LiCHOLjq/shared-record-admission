@@ -1,0 +1,62 @@
+{
+  "kind": "explanatory schematics",
+  "illustrative_example": {
+    "A": [
+      "a",
+      "b",
+      "c"
+    ],
+    "B": [
+      "b",
+      "c",
+      "d"
+    ],
+    "note": "Not an experimental measurement"
+  },
+  "recorded_example": {
+    "source": "study/admission/results.json.gz",
+    "graph": "USAir97.tar.gz",
+    "panel_index_zero_based": 5,
+    "order": "rcm",
+    "warm": false,
+    "quarter": 2,
+    "capacity": 16,
+    "requests_one_based": [
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "verified_union_sizes": [
+      19,
+      18,
+      16,
+      14
+    ],
+    "original_vertex_ids_zero_based": [
+      256,
+      246,
+      240,
+      285,
+      280,
+      321,
+      282,
+      270,
+      299,
+      297
+    ]
+  },
+  "source_sha256": "d7d3a927c20bde794860be11e975ca2cb805991c70b0fe91f97c6a898d75f7f6"
+}

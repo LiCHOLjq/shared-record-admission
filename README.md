@@ -8,7 +8,7 @@ The study asks how many nonnegative linear counters are needed to reproduce an a
 
 Run from the repository root with Python 3.10 or newer. The download and verification steps use only the standard library. Internet is needed only for the first command; the remaining verification is offline. Choose new output directories for every run.
 
-The relocated package was exercised with CPython 3.11.14; all fourteen Python files also pass the Python 3.10 grammar check. A separate Python 3.10 runtime run was not performed.
+The relocated package was exercised with CPython 3.11.14; all Python files also pass the Python 3.10 grammar check. A separate Python 3.10 runtime run was not performed.
 
 ```sh
 python -B fetch_inputs.py
@@ -40,9 +40,12 @@ python -B supplementary/verify_search_results.py ../admission-search-rerun ../ad
 python -B supplementary/describe_instances.py ../admission-description
 python -B scripts/plot_results.py
 python -B scripts/plot_supplement.py
+python -B scripts/plot_manuscript_layout.py
 ```
 
 The stronger-search schedule includes all 48 primary panels, with 30-second per-panel budgets for clique and upper-bound search and a five-second maximum per LP. It searches dimension bounds, not an exact dimension formulation. Its `--artifact-dir` option can point to another `study/` directory. The plotting programs overwrite their generated files in `figures/`, including vector PDFs, 400-dpi PNGs and source CSVs; regeneration may change plotting metadata/file digests, so run `check` on the untouched release before regenerating. Generated table snippets are plotting outputs, not a manuscript.
+
+`plot_manuscript_layout.py` adds four neutral `compact_*` figure sets from existing public CSV/JSON sources: two one-by-four result panels, a shared-record/trade illustration and a horizontal certification workflow. It needs only NumPy and Matplotlib, with no TeX, raw matrix downloads or optimizer. These compact derivatives export vector PDFs and 220-dpi PNG previews; the earlier 400-dpi figures remain available. Scientific observations, bounds and witness values are unchanged. See `figures/compact_layout_notes.md` for full captions and interpretation limits.
 
 ## Contents and evidence
 

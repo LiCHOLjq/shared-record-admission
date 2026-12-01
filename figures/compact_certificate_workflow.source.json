@@ -1,0 +1,32 @@
+{
+  "basis": "Explanatory workflow defined from the study and verification stages; not experimental data",
+  "original_stage_order": [
+    "Physical admission contract",
+    "Exact labels on the ten-row cube",
+    "Three certificate/construction/comparator branches",
+    "Independent verification"
+  ],
+  "all_original_concepts_retained": [
+    "graph support",
+    "row panel",
+    "fixed cache",
+    "capacity B",
+    "1024 record unions",
+    "minimal unsafe masks",
+    "maximal feasible masks",
+    "equal-incidence trades",
+    "clique counter bound",
+    "disjoint feasible-pair refusal bound",
+    "group unsafe masks",
+    "LP",
+    "integer rounding",
+    "split failed groups",
+    "additive footprints",
+    "Hunter pairwise bound",
+    "exact incidence histogram",
+    "original matrices",
+    "every mask",
+    "witnesses",
+    "stateful API"
+  ]
+}

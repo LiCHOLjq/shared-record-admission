@@ -1,0 +1,21 @@
+{
+  "purpose": "Layout derivative only; data and scientific interpretation unchanged.",
+  "source_csv": "compact_large_bounds.csv",
+  "source_sha256": "f31923fd66404c75e055fa3a417dc2ca9ccf991ee5cf94de6160b5dd237f4bb8",
+  "rows": 41,
+  "layout": "one row by four graph panels",
+  "font_sizes_pt": {
+    "titles": 9,
+    "labels": 8.5,
+    "ticks": 8
+  },
+  "figure_inches": [
+    7.1,
+    2.55
+  ],
+  "png_dpi": 220,
+  "pdf": "vector",
+  "script": "scripts/plot_manuscript_layout.py",
+  "script_sha256": "af05fa0e484197423fc073a9095d9f26c3d51c0ece1bea9744696f65f5f979d2",
+  "details": "All 41 six-block maxima retained; all lower-bound annotations and y=2 threshold retained. US Air remains five points on the same 1\u201312 horizontal scale."
+}

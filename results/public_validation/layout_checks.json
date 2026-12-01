@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "scope": "Layout-only supplement to the public repository; no scientific audit rerun or new experiment.",
+  "script": "scripts/plot_manuscript_layout.py",
+  "script_sha256": "af05fa0e484197423fc073a9095d9f26c3d51c0ece1bea9744696f65f5f979d2",
+  "source_csv_byte_identical": {
+    "search_bounds": true,
+    "large_bounds": true
+  },
+  "source_png_pixel_identical": {
+    "search_bounds": true,
+    "large_bounds": true,
+    "shared_records_trade": true,
+    "certificate_workflow": true
+  },
+  "pdf_properties": {
+    "search_bounds": {
+      "pages": 1,
+      "image_objects": 0,
+      "width_points": 511.20001220703125,
+      "height_points": 183.60000610351562
+    },
+    "large_bounds": {
+      "pages": 1,
+      "image_objects": 0,
+      "width_points": 511.20001220703125,
+      "height_points": 183.60000610351562
+    },
+    "shared_records_trade": {
+      "pages": 1,
+      "image_objects": 0,
+      "width_points": 511.20001220703125,
+      "height_points": 194.39999389648438
+    },
+    "certificate_workflow": {
+      "pages": 1,
+      "image_objects": 0,
+      "width_points": 511.20001220703125,
+      "height_points": 151.1999969482422
+    }
+  },
+  "unchanged_previously_published_scientific_files": 62,
+  "scientific_audit_status": "Earlier passed audits retained unchanged; no algorithm, record or scientific source changed in this layout update.",
+  "public_payload_scan": {
+    "text_layers": 244,
+    "findings": [],
+    "git_metadata_excluded": true
+  },
+  "visual_review": "All four figures inspected. Source and public workflow borders corrected with clip_on=False; final borders are visible.",
+  "exports": {
+    "result_layout": "one row by four graph panels",
+    "vector_pdf": true,
+    "png_dpi": 220
+  }
+}
