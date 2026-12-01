@@ -1,0 +1,45 @@
+{
+  "script": "scripts/plot_supplement.py",
+  "script_sha256": "09a4a5fa63993f256f379599c1745b5f50748cba6f5c37084baadff8bafedb51",
+  "inputs": {
+    "results\\search\\results.json": "0295301382d7c750a748f5a5362e1fa7c6e9c97e11ca9ebc29872bf9fb1086a0",
+    "results\\search\\receipt.json": "e5e538280032dfd35f340d03257f3b43b50b05ba199774dd1f745befc287650a",
+    "results\\description\\graphs.json": "391717367f210f8efbe32fea98cc621ad650c7969eb6f874e8f4e72c1c094bd2",
+    "results\\description\\panels.json": "3fd2c4098c517b94b2bd51ade91928dea6ca9ba528c3d3d5e0406e94a29b1acc",
+    "results\\description\\panel_details.json": "d7ef284b4c89e7f7bd873a52d3f3ade231bd6cd88cf88b07ae9b1eb9c534552c",
+    "results\\description\\illustrative_contrast.json": "374267e5e6b3d5536862cef45d499a13d49532f12a0b298b861a43610346d338",
+    "study\\admission\\results.json.gz": "d7d3a927c20bde794860be11e975ca2cb805991c70b0fe91f97c6a898d75f7f6"
+  },
+  "outputs": {
+    "figures\\search_bounds.pdf": "82eb57df564e36451e7f1891febc96b6f63aef8d43d8a616684207defe0dbda0",
+    "figures\\search_bounds.png": "375fbbd9396d4c1369328c41eaf07c99b68cccfbcb02c4d71953b5e4d295435e",
+    "figures\\search_bounds.csv": "efb7e2eb4e4a810f374d70042f62fd7bad79fe81b1fa545730fd475cf58ce6d5",
+    "figures\\incidence_contrast.pdf": "d55e6478e847b5afd133f2c568022c90b2c7a848875eaf2cacd45c2293671f73",
+    "figures\\incidence_contrast.png": "f02f904f291bcddae1e4a0a5f1f368a99ef4d71f1f6974feb6d72ca09d200371",
+    "figures\\incidence_contrast.csv": "16c67d1bfbda24db25b100e575720e229f1e3eb7c06325ada48bb7d7a9b819b3",
+    "figures\\generated_tables.tex": "7c471d5a578e6c1b937dab021fa743ebadd8bd68e0322a9724029378aade8100",
+    "figures\\graph_description_table.csv": "1b87bedfdc06196015f2eacc9bbf3c0a8317317b16c9e0ff1faefa8e7bb74431",
+    "figures\\search_summary_table.csv": "3a7ee99ad0a23099ab071435cece5a1721496050ed6922e9a631c0fcfb8c6432",
+    "figures\\incidence_contrast_summary.csv": "e6cd0bb61264d793f33258d26967310d6cb04dd539e57f5693ccbd00c9798e9c",
+    "figures\\supplement_plot_statistics.json": "bf48f8802ffb6691fe731121532b33403c9868041a048e36208cd8ef5cb0e031",
+    "figures\\plot_notes.md": "2451e83e32c3356edca995ed7259a1ff0cf42312c68bbac1054ad97e987c335f"
+  },
+  "software": {
+    "python": "3.11.14",
+    "numpy": "2.4.0",
+    "matplotlib": "3.10.9"
+  },
+  "search_transform": "All 48 primary cells, sorted by archive index within graph; old/new bounds without aggregation; horizontal offsets only for visibility",
+  "contrast_transform": "Recorded retrospective pair, all eleven nonempty masks each, numeric mask sort; binary membership matrix; column tick=histogram bucket record count",
+  "tables": "Unique undirected edge and degree descriptors from graphs.json; per-graph min/max over all twelve primary panels; search counts and integer gaps over completed calibration records",
+  "uncertainty": "None: deterministic finite results and bounds; no smoothing, randomization or confidence intervals",
+  "selection_rule": "Post-review illustrative pair: same graph, same incidence bucket count, same number of nonzero overlap pairs, opposite Hunter decision exactness; minimize relative union-size difference.",
+  "interpretation": "Descriptive contrast only; other features and capacities differ, so this is not a causal matched experiment.",
+  "export": {
+    "width_mm": 158,
+    "png_dpi": 400,
+    "pdf_fonts": "TrueType embedded",
+    "background": "opaque white"
+  },
+  "journal": "General manuscript figures; no target-journal compliance asserted"
+}

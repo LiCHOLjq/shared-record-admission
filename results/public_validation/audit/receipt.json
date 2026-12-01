@@ -1,0 +1,16 @@
+{
+  "mode": "audit",
+  "verified_manifest_entries": 50,
+  "primary_file_sha256": "d7d3a927c20bde794860be11e975ca2cb805991c70b0fe91f97c6a898d75f7f6",
+  "cells": 576,
+  "mask_decisions": 589824,
+  "primary_panels": 48,
+  "incremental_attempts": 130200,
+  "hunter_decisions": 49152,
+  "hunter_false_denials": 122,
+  "scientific_fields_match": true,
+  "elapsed_seconds": 1.938,
+  "python": "3.11.14",
+  "system": "Windows",
+  "platform_machine": "AMD64"
+}

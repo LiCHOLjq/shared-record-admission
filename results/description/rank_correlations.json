@@ -1,0 +1,122 @@
+[
+  {
+    "group": "pooled_48",
+    "n_panels": 48,
+    "feature": "duplication_factor",
+    "outcome": "lower",
+    "spearman_rho": 0.13599527540043738,
+    "interpretation": "post-review descriptive; no p-value, causality, or population inference"
+  },
+  {
+    "group": "pooled_48",
+    "n_panels": 48,
+    "feature": "incidence_histogram_buckets",
+    "outcome": "lower",
+    "spearman_rho": -0.04783665596207619,
+    "interpretation": "post-review descriptive; no p-value, causality, or population inference"
+  },
+  {
+    "group": "pooled_48",
+    "n_panels": 48,
+    "feature": "pair_jaccard_mean",
+    "outcome": "hunter_refusal_rate",
+    "spearman_rho": 0.23252868678891037,
+    "interpretation": "post-review descriptive; no p-value, causality, or population inference"
+  },
+  {
+    "group": "1138_bus.tar.gz",
+    "n_panels": 12,
+    "feature": "duplication_factor",
+    "outcome": "lower",
+    "spearman_rho": 0.34377582547616437,
+    "interpretation": "post-review descriptive; no p-value, causality, or population inference"
+  },
+  {
+    "group": "1138_bus.tar.gz",
+    "n_panels": 12,
+    "feature": "incidence_histogram_buckets",
+    "outcome": "lower",
+    "spearman_rho": 0.6342565481106938,
+    "interpretation": "post-review descriptive; no p-value, causality, or population inference"
+  },
+  {
+    "group": "1138_bus.tar.gz",
+    "n_panels": 12,
+    "feature": "pair_jaccard_mean",
+    "outcome": "hunter_refusal_rate",
+    "spearman_rho": null,
+    "interpretation": "post-review descriptive; no p-value, causality, or population inference"
+  },
+  {
+    "group": "USAir97.tar.gz",
+    "n_panels": 12,
+    "feature": "duplication_factor",
+    "outcome": "lower",
+    "spearman_rho": 0.28386354538174535,
+    "interpretation": "post-review descriptive; no p-value, causality, or population inference"
+  },
+  {
+    "group": "USAir97.tar.gz",
+    "n_panels": 12,
+    "feature": "incidence_histogram_buckets",
+    "outcome": "lower",
+    "spearman_rho": 0.164343064245757,
+    "interpretation": "post-review descriptive; no p-value, causality, or population inference"
+  },
+  {
+    "group": "USAir97.tar.gz",
+    "n_panels": 12,
+    "feature": "pair_jaccard_mean",
+    "outcome": "hunter_refusal_rate",
+    "spearman_rho": -0.06656735199784074,
+    "interpretation": "post-review descriptive; no p-value, causality, or population inference"
+  },
+  {
+    "group": "bcsstk18.tar.gz",
+    "n_panels": 12,
+    "feature": "duplication_factor",
+    "outcome": "lower",
+    "spearman_rho": -0.0820575482893428,
+    "interpretation": "post-review descriptive; no p-value, causality, or population inference"
+  },
+  {
+    "group": "bcsstk18.tar.gz",
+    "n_panels": 12,
+    "feature": "incidence_histogram_buckets",
+    "outcome": "lower",
+    "spearman_rho": 0.2916191915045203,
+    "interpretation": "post-review descriptive; no p-value, causality, or population inference"
+  },
+  {
+    "group": "bcsstk18.tar.gz",
+    "n_panels": 12,
+    "feature": "pair_jaccard_mean",
+    "outcome": "hunter_refusal_rate",
+    "spearman_rho": -0.08450913782447983,
+    "interpretation": "post-review descriptive; no p-value, causality, or population inference"
+  },
+  {
+    "group": "ca-GrQc.tar.gz",
+    "n_panels": 12,
+    "feature": "duplication_factor",
+    "outcome": "lower",
+    "spearman_rho": -0.13803132060420129,
+    "interpretation": "post-review descriptive; no p-value, causality, or population inference"
+  },
+  {
+    "group": "ca-GrQc.tar.gz",
+    "n_panels": 12,
+    "feature": "incidence_histogram_buckets",
+    "outcome": "lower",
+    "spearman_rho": 0.099476026471412,
+    "interpretation": "post-review descriptive; no p-value, causality, or population inference"
+  },
+  {
+    "group": "ca-GrQc.tar.gz",
+    "n_panels": 12,
+    "feature": "pair_jaccard_mean",
+    "outcome": "hunter_refusal_rate",
+    "spearman_rho": 0.131013944022344,
+    "interpretation": "post-review descriptive; no p-value, causality, or population inference"
+  }
+]

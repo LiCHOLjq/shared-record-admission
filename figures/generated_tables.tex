@@ -1,0 +1,36 @@
+% Generated from completed records by scripts/plot_supplement.py.
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Structural description of the four source patterns and their primary ten-row panels. Edges are unique undirected off-diagonal support pairs; degrees exclude self-loops. Union and incidence-bucket ranges are over the twelve cold-cache primary panels of each graph.}
+\label{tab:graph_description}
+\begin{tabular}{lrrrrcc}
+\toprule
+Graph & Vertices & Edges & \shortstack{Mean\\degree} & \shortstack{Max\\degree} & \shortstack{Union\\range} & \shortstack{Bucket\\range}\\
+\midrule
+1138-bus & 1,138 & 1,458 & 2.56 & 17 & 20--37 & 12--17\\
+US Air & 332 & 2,126 & 12.81 & 139 & 22--208 & 10--49\\
+BCS stiffness & 11,948 & 68,571 & 11.48 & 48 & 10--95 & 10--43\\
+Collaboration & 5,242 & 14,484 & 5.53 & 81 & 12--106 & 5--18\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Calibration of the primary dimension bounds with exact maximum-clique search on the same two-trade graph and deterministic upper-bound restarts. Closed counts denote equal lower and upper bounds; improved uppers count panels. All 48 clique searches completed, no lower bound increased, and no stage timed out. A maximum clique is not in general the counter dimension.}
+\label{tab:search_calibration}
+\begin{tabular}{lrrrrrr}
+\toprule
+Graph & Panels & \shortstack{Old\\closed} & \shortstack{New\\closed} & \shortstack{Upper\\improved} & \shortstack{Old max\\gap} & \shortstack{New max\\gap}\\
+\midrule
+1138-bus & 12 & 7 & 8 & 5 & 4 & 2\\
+US Air & 12 & 4 & 7 & 5 & 8 & 4\\
+BCS stiffness & 12 & 3 & 3 & 7 & 6 & 5\\
+Collaboration & 12 & 2 & 3 & 5 & 11 & 6\\
+\midrule
+All panels & 48 & 16 & 21 & 22 & 11 & 6\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "completed_utc": "2026-11-28T15:38:27.799261+00:00",
+  "python": "3.11.14",
+  "summary": {
+    "panels": 48,
+    "masks_checked": 49152,
+    "clique_trades_verified": 221,
+    "lower_improved": 0,
+    "upper_improved": 22,
+    "exact_before": 16,
+    "exact_after": 21,
+    "initial_gap_sum": 103,
+    "final_gap_sum": 57,
+    "initial_gap_median": 1.0,
+    "final_gap_median": 1.0,
+    "initial_gap_max": 11,
+    "final_gap_max": 6,
+    "searcher_reported_complete_cliques": 48
+  },
+  "per_graph": [
+    {
+      "graph": "1138_bus.tar.gz",
+      "panels": 12,
+      "lower_improved": 0,
+      "upper_improved": 5,
+      "exact_before": 7,
+      "exact_after": 8,
+      "initial_gap_sum": 15,
+      "final_gap_sum": 7,
+      "initial_gap_max": 4,
+      "final_gap_max": 2
+    },
+    {
+      "graph": "USAir97.tar.gz",
+      "panels": 12,
+      "lower_improved": 0,
+      "upper_improved": 5,
+      "exact_before": 4,
+      "exact_after": 7,
+      "initial_gap_sum": 22,
+      "final_gap_sum": 10,
+      "initial_gap_max": 8,
+      "final_gap_max": 4
+    },
+    {
+      "graph": "bcsstk18.tar.gz",
+      "panels": 12,
+      "lower_improved": 0,
+      "upper_improved": 7,
+      "exact_before": 3,
+      "exact_after": 3,
+      "initial_gap_sum": 29,
+      "final_gap_sum": 16,
+      "initial_gap_max": 6,
+      "final_gap_max": 5
+    },
+    {
+      "graph": "ca-GrQc.tar.gz",
+      "panels": 12,
+      "lower_improved": 0,
+      "upper_improved": 5,
+      "exact_before": 2,
+      "exact_after": 3,
+      "initial_gap_sum": 37,
+      "final_gap_sum": 24,
+      "initial_gap_max": 11,
+      "final_gap_max": 6
+    }
+  ],
+  "independently_verified": [
+    "Original panel IDs and selection formula",
+    "All48 exact occupancy truth tables",
+    "Full minimal-unsafe pair-trade incompatibility graphs via feasible-pair signatures",
+    "Every saved clique trade and pairwise completeness",
+    "Frozen and new integer conjunctions on all1024 requests per panel",
+    "Matching lower/upper certificates establish credit dimension on21 panels"
+  ],
+  "not_independently_verified": [
+    "Searcher's maximum-clique optimality and branch-and-bound termination history",
+    "Completeness or optimality of LP restart search",
+    "Timing or environment beyond recorded server metadata"
+  ],
+  "interpretation": "A complete maximum clique search on the pair-trade graph does not prove the minimum counter dimension when the integer upper bound is larger.",
+  "historical_support_module_sha256": "36fb30b46b1c17870c2304bdf3cd735c19b84655a64eb64e04c95b5875575196",
+  "historical_verifier_sha256": "e81ab408221f89faa6864fe3d17213c3ef0aeb0b212e81d4e25980e2db9743ed",
+  "historical_input_sha256": {
+    "frozen_results": "d7d3a927c20bde794860be11e975ca2cb805991c70b0fe91f97c6a898d75f7f6",
+    "search_results": "4aaaaf9469192a9e091f7547c0e9cbb2b7d21c54ec633b00a0ff7eda79f7c5e9",
+    "search_protocol": "eec60888f80010ceef6ceaa896b381c1d98b2285ae24c75a2eab38d8b786c7eb",
+    "1138_bus.tar.gz": "c746097ff48303b4eeb170cd010283c8eb3d8e8f212132cd91d22228c42c28c2",
+    "USAir97.tar.gz": "b86617eb5895496373a9abe1b147693bbb569c209660beb2011f0c0a30d63a0d",
+    "bcsstk18.tar.gz": "ebd14190b838f623f7a3ab9c73ff88badc9f9c084b8f12862891929a7bbb8fc8",
+    "ca-GrQc.tar.gz": "ded7c817aa5deb5d1f19a6b49fada0376be2f136d40cc62d77b8eb4a63c31fc7"
+  },
+  "provenance_note": "Archived verification of the historical search payload; see results/public_validation/search for verification of the relocated public payload."
+}

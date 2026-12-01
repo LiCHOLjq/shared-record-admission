@@ -1,0 +1,13 @@
+order,warm,quarter,alpha,panels,at_least_two,at_least_three
+native,False,1,0.25,48,23,2
+native,False,2,0.5,48,31,22
+native,False,3,0.75,48,31,23
+native,True,1,0.25,48,18,1
+native,True,2,0.5,48,22,15
+native,True,3,0.75,48,25,16
+rcm,False,1,0.25,48,28,4
+rcm,False,2,0.5,48,42,33
+rcm,False,3,0.75,48,40,28
+rcm,True,1,0.25,48,24,3
+rcm,True,2,0.5,48,37,23
+rcm,True,3,0.75,48,36,20

@@ -1,0 +1,5 @@
+graph,source_graph,n,undirected_edges,degree_mean,degree_max,primary_union_min,primary_union_max,histogram_buckets_min,histogram_buckets_max
+1138-bus,1138_bus.tar.gz,1138,1458,2.562390158172232,17,20,37,12,17
+US Air,USAir97.tar.gz,332,2126,12.80722891566265,139,22,208,10,49
+BCS stiffness,bcsstk18.tar.gz,11948,68571,11.478239035821895,48,10,95,10,43
+Collaboration,ca-GrQc.tar.gz,5242,14484,5.526135062953071,81,12,106,5,18

@@ -1,0 +1,57 @@
+{
+  "purpose": "Presentation of frozen experiment results; no experiments, fits or raw-data edits",
+  "inputs": {
+    "study\\admission\\results.json.gz": "d7d3a927c20bde794860be11e975ca2cb805991c70b0fe91f97c6a898d75f7f6",
+    "study\\admission\\large.json.gz": "e10230ad0c9f18a923edf3c1df3bd5e93b7d29f5e5f821c568bde8b6e720751f",
+    "study\\admission\\protocol.md": "3fcfbcb12330145e34a10fbf58de824142ef2a7304a81b9b0acb8f5a52d6ff77",
+    "study\\admission\\large_protocol.md": "5ac13c881fd7e9e6736c27d4bd95cb8206d70085c8ae52c5d04bc3a188f5db94"
+  },
+  "script": "scripts\\plot_results.py",
+  "script_sha256": "77e1fb5899642972a4067f9a753231fb3b86019fe6b872cbaac0e4f2312fff2e",
+  "software": {
+    "python": "3.11.14",
+    "matplotlib": "3.10.9",
+    "numpy": "2.4.0"
+  },
+  "primary_selection": "order=rcm, warm=false, quarter=2; all 12 selected panels from each of four graphs",
+  "panel_order": "Increasing zero-based archived panel index within each graph; figure labels are 1-based selected-panel ordinals",
+  "dimension_intervals": "lower and upper are certified/constructive integer bounds, NOT statistical confidence intervals",
+  "refusal_estimator": "Sum recorded refused masks over selected panels divided by sum recorded feasible masks; pooled results are ratio of totals",
+  "trade_semantics": "len(disjoint_safe_trades) gives certified minimum refusals for ANY overflow-free single counter; not a measured fitted gate",
+  "hunter_semantics": "tree_false_reject counts measured decision errors among feasible masks; zero does not imply exact load reconstruction",
+  "sensitivity": "For each of 12 order/cache/quarter settings count lower>=2 and lower>=3 over 48 panels; no exclusions; same color range 0..48",
+  "large_bounds": "Maximum of six recorded restricted-cube lower bounds per panel; not an exact dimension or an upper bound",
+  "missing_and_exclusions": "None. US Air has only five full 64-row panels; no padding or fabricated points",
+  "uncertainty": "None; exhaustive finite-mask decisions and deterministic certificates, not sampled demand frequencies",
+  "smoothing": "None",
+  "exports": {
+    "width_mm": 158,
+    "png_dpi": 400,
+    "pdf": "vector; embedded TrueType fonts",
+    "background": "opaque white"
+  },
+  "journal": "Generic manuscript figures; exact journal and submission phase unspecified",
+  "procedural_reference": {
+    "title": "Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents",
+    "authors": "Timothy Kassis; Vinayak Agarwal; Yuhuan He; Darshil Patel; Aubrey M. Brueckner",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2609.00065",
+    "doi": "10.48550/arXiv.2609.00065",
+    "primary_record_checked": "2026-11-28",
+    "scope": "Figure-production procedures only, not evidence for research claims"
+  },
+  "outputs": {
+    "large_bounds.csv": "f31923fd66404c75e055fa3a417dc2ca9ccf991ee5cf94de6160b5dd237f4bb8",
+    "large_bounds.pdf": "bbfac5a820ae8736078c2bd811dab9accbc9dbcc925002871ceb3b74e8bc6f62",
+    "large_bounds.png": "49d089c20ae91bd72de6a15c911c752baced5a49b5d473cdb024008d0d7e43f7",
+    "primary_bounds.csv": "65aaeb65c04c36c934137d66b36bfe4779a9ba275a0eb8d7b44d41ec96d86574",
+    "primary_bounds.pdf": "902db92cca67082f7af7509104c4742fdcf6a6057b74c008f04418b05a077421",
+    "primary_bounds.png": "e020e1bdc56ced46c40aeb01aca08b240297d8680fa65067525c9d983f96d293",
+    "refusal_rates.csv": "87b0ae71b167f576210fa126c46c07a9f81180276e11f03c6c96b53e37a31a46",
+    "refusal_rates.pdf": "8bc8a42b92ef996fa3a3c6de61ccb9deeee5250104e7eb86c5fc5af3ff8971f7",
+    "refusal_rates.png": "2ae0090291ff48eb4e90d5586837670a79f31e1ac1f3aaf73ea522e862ec817a",
+    "sensitivity.csv": "f70f0e61963f17c2fac23535c8927d67fde4ddbb6e7a62bbcb2ac4c377e73011",
+    "sensitivity.pdf": "2ced2dd1bb540cf5b5a401e1e6708213182a76b91e7932e0399f0b5567d36e29",
+    "sensitivity.png": "97454ee4a05f06ca725f22fce59f4a4e48b06e1e896268f85a50e2c544bb692e"
+  }
+}

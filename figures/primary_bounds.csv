@@ -1,0 +1,49 @@
+graph,source_archive,selected_panel,archive_panel_index_zero_based,capacity_records,lower_bound,upper_bound,bounds_coincide,hunter_decision_exact
+1138-bus,1138_bus.tar.gz,1,5,11,2,2,True,True
+1138-bus,1138_bus.tar.gz,2,15,11,4,7,False,True
+1138-bus,1138_bus.tar.gz,3,24,12,3,3,True,True
+1138-bus,1138_bus.tar.gz,4,33,10,4,4,True,True
+1138-bus,1138_bus.tar.gz,5,43,12,4,4,True,True
+1138-bus,1138_bus.tar.gz,6,52,12,3,6,False,True
+1138-bus,1138_bus.tar.gz,7,61,13,4,7,False,True
+1138-bus,1138_bus.tar.gz,8,71,11,2,2,True,True
+1138-bus,1138_bus.tar.gz,9,80,18,2,2,True,True
+1138-bus,1138_bus.tar.gz,10,89,18,4,8,False,True
+1138-bus,1138_bus.tar.gz,11,99,16,2,4,False,True
+1138-bus,1138_bus.tar.gz,12,108,10,2,2,True,True
+US Air,USAir97.tar.gz,1,2,19,2,3,False,True
+US Air,USAir97.tar.gz,2,5,16,3,4,False,False
+US Air,USAir97.tar.gz,3,7,11,4,8,False,True
+US Air,USAir97.tar.gz,4,10,29,3,11,False,False
+US Air,USAir97.tar.gz,5,13,14,3,8,False,True
+US Air,USAir97.tar.gz,6,15,30,2,3,False,True
+US Air,USAir97.tar.gz,7,18,34,1,1,True,True
+US Air,USAir97.tar.gz,8,21,20,4,5,False,False
+US Air,USAir97.tar.gz,9,23,50,1,1,True,True
+US Air,USAir97.tar.gz,10,26,79,1,1,True,True
+US Air,USAir97.tar.gz,11,29,104,3,4,False,False
+US Air,USAir97.tar.gz,12,31,17,1,1,True,True
+BCS stiffness,bcsstk18.tar.gz,1,50,20,3,4,False,True
+BCS stiffness,bcsstk18.tar.gz,2,150,38,5,8,False,False
+BCS stiffness,bcsstk18.tar.gz,3,249,23,2,2,True,True
+BCS stiffness,bcsstk18.tar.gz,4,348,47,4,10,False,False
+BCS stiffness,bcsstk18.tar.gz,5,448,33,3,4,False,False
+BCS stiffness,bcsstk18.tar.gz,6,547,31,4,4,True,False
+BCS stiffness,bcsstk18.tar.gz,7,647,28,4,6,False,False
+BCS stiffness,bcsstk18.tar.gz,8,746,41,4,9,False,False
+BCS stiffness,bcsstk18.tar.gz,9,846,31,4,6,False,False
+BCS stiffness,bcsstk18.tar.gz,10,945,30,4,8,False,False
+BCS stiffness,bcsstk18.tar.gz,11,1044,21,4,9,False,False
+BCS stiffness,bcsstk18.tar.gz,12,1144,5,1,1,True,True
+Collaboration,ca-GrQc.tar.gz,1,22,6,4,6,False,True
+Collaboration,ca-GrQc.tar.gz,2,66,6,4,6,False,True
+Collaboration,ca-GrQc.tar.gz,3,109,10,6,17,False,True
+Collaboration,ca-GrQc.tar.gz,4,153,15,5,6,False,True
+Collaboration,ca-GrQc.tar.gz,5,197,15,5,12,False,True
+Collaboration,ca-GrQc.tar.gz,6,240,8,5,6,False,True
+Collaboration,ca-GrQc.tar.gz,7,284,11,6,13,False,True
+Collaboration,ca-GrQc.tar.gz,8,327,12,5,9,False,True
+Collaboration,ca-GrQc.tar.gz,9,371,13,4,5,False,False
+Collaboration,ca-GrQc.tar.gz,10,415,38,2,2,True,True
+Collaboration,ca-GrQc.tar.gz,11,458,15,1,1,True,True
+Collaboration,ca-GrQc.tar.gz,12,502,53,4,5,False,True

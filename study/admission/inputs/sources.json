@@ -1,0 +1,22 @@
+{
+  "1138_bus.tar.gz": {
+    "sha256": "c746097ff48303b4eeb170cd010283c8eb3d8e8f212132cd91d22228c42c28c2",
+    "url": "https://www.cise.ufl.edu/research/sparse/MM/HB/1138_bus.tar.gz",
+    "collection_entry": "https://sparse.tamu.edu/HB/1138_bus"
+  },
+  "USAir97.tar.gz": {
+    "sha256": "b86617eb5895496373a9abe1b147693bbb569c209660beb2011f0c0a30d63a0d",
+    "url": "https://www.cise.ufl.edu/research/sparse/MM/Pajek/USAir97.tar.gz",
+    "collection_entry": "https://sparse.tamu.edu/Pajek/USAir97"
+  },
+  "bcsstk18.tar.gz": {
+    "sha256": "ebd14190b838f623f7a3ab9c73ff88badc9f9c084b8f12862891929a7bbb8fc8",
+    "url": "https://www.cise.ufl.edu/research/sparse/MM/HB/bcsstk18.tar.gz",
+    "collection_entry": "https://sparse.tamu.edu/HB/bcsstk18"
+  },
+  "ca-GrQc.tar.gz": {
+    "sha256": "ded7c817aa5deb5d1f19a6b49fada0376be2f136d40cc62d77b8eb4a63c31fc7",
+    "url": "https://www.cise.ufl.edu/research/sparse/MM/SNAP/ca-GrQc.tar.gz",
+    "collection_entry": "https://sparse.tamu.edu/SNAP/ca-GrQc"
+  }
+}

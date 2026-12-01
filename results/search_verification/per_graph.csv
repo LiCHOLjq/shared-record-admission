@@ -1,0 +1,5 @@
+graph,panels,lower_improved,upper_improved,exact_before,exact_after,initial_gap_sum,final_gap_sum,initial_gap_max,final_gap_max
+1138_bus.tar.gz,12,0,5,7,8,15,7,4,2
+USAir97.tar.gz,12,0,5,4,7,22,10,8,4
+bcsstk18.tar.gz,12,0,7,3,3,29,16,6,5
+ca-GrQc.tar.gz,12,0,5,2,3,37,24,11,6

@@ -1,0 +1,237 @@
+{
+  "status": "complete",
+  "started_utc": "2026-11-28T15:35:46.876760+00:00",
+  "protocol_sha256": "9031af1dde7567119b551064aab1f7f5a836fecdfeb161e3fa7faaadffe1319e",
+  "inputs": {
+    "study/admission/results.json.gz": "d7d3a927c20bde794860be11e975ca2cb805991c70b0fe91f97c6a898d75f7f6",
+    "supplementary/protocol_search.md": "9031af1dde7567119b551064aab1f7f5a836fecdfeb161e3fa7faaadffe1319e",
+    "study/admission/inputs/1138_bus.tar.gz": "c746097ff48303b4eeb170cd010283c8eb3d8e8f212132cd91d22228c42c28c2",
+    "study/admission/inputs/USAir97.tar.gz": "b86617eb5895496373a9abe1b147693bbb569c209660beb2011f0c0a30d63a0d",
+    "study/admission/inputs/bcsstk18.tar.gz": "ebd14190b838f623f7a3ab9c73ff88badc9f9c084b8f12862891929a7bbb8fc8",
+    "study/admission/inputs/ca-GrQc.tar.gz": "ded7c817aa5deb5d1f19a6b49fada0376be2f136d40cc62d77b8eb4a63c31fc7"
+  },
+  "planned_panels": [
+    {
+      "graph": "1138_bus.tar.gz",
+      "index": 5
+    },
+    {
+      "graph": "1138_bus.tar.gz",
+      "index": 15
+    },
+    {
+      "graph": "1138_bus.tar.gz",
+      "index": 24
+    },
+    {
+      "graph": "1138_bus.tar.gz",
+      "index": 33
+    },
+    {
+      "graph": "1138_bus.tar.gz",
+      "index": 43
+    },
+    {
+      "graph": "1138_bus.tar.gz",
+      "index": 52
+    },
+    {
+      "graph": "1138_bus.tar.gz",
+      "index": 61
+    },
+    {
+      "graph": "1138_bus.tar.gz",
+      "index": 71
+    },
+    {
+      "graph": "1138_bus.tar.gz",
+      "index": 80
+    },
+    {
+      "graph": "1138_bus.tar.gz",
+      "index": 89
+    },
+    {
+      "graph": "1138_bus.tar.gz",
+      "index": 99
+    },
+    {
+      "graph": "1138_bus.tar.gz",
+      "index": 108
+    },
+    {
+      "graph": "USAir97.tar.gz",
+      "index": 2
+    },
+    {
+      "graph": "USAir97.tar.gz",
+      "index": 5
+    },
+    {
+      "graph": "USAir97.tar.gz",
+      "index": 7
+    },
+    {
+      "graph": "USAir97.tar.gz",
+      "index": 10
+    },
+    {
+      "graph": "USAir97.tar.gz",
+      "index": 13
+    },
+    {
+      "graph": "USAir97.tar.gz",
+      "index": 15
+    },
+    {
+      "graph": "USAir97.tar.gz",
+      "index": 18
+    },
+    {
+      "graph": "USAir97.tar.gz",
+      "index": 21
+    },
+    {
+      "graph": "USAir97.tar.gz",
+      "index": 23
+    },
+    {
+      "graph": "USAir97.tar.gz",
+      "index": 26
+    },
+    {
+      "graph": "USAir97.tar.gz",
+      "index": 29
+    },
+    {
+      "graph": "USAir97.tar.gz",
+      "index": 31
+    },
+    {
+      "graph": "bcsstk18.tar.gz",
+      "index": 50
+    },
+    {
+      "graph": "bcsstk18.tar.gz",
+      "index": 150
+    },
+    {
+      "graph": "bcsstk18.tar.gz",
+      "index": 249
+    },
+    {
+      "graph": "bcsstk18.tar.gz",
+      "index": 348
+    },
+    {
+      "graph": "bcsstk18.tar.gz",
+      "index": 448
+    },
+    {
+      "graph": "bcsstk18.tar.gz",
+      "index": 547
+    },
+    {
+      "graph": "bcsstk18.tar.gz",
+      "index": 647
+    },
+    {
+      "graph": "bcsstk18.tar.gz",
+      "index": 746
+    },
+    {
+      "graph": "bcsstk18.tar.gz",
+      "index": 846
+    },
+    {
+      "graph": "bcsstk18.tar.gz",
+      "index": 945
+    },
+    {
+      "graph": "bcsstk18.tar.gz",
+      "index": 1044
+    },
+    {
+      "graph": "bcsstk18.tar.gz",
+      "index": 1144
+    },
+    {
+      "graph": "ca-GrQc.tar.gz",
+      "index": 22
+    },
+    {
+      "graph": "ca-GrQc.tar.gz",
+      "index": 66
+    },
+    {
+      "graph": "ca-GrQc.tar.gz",
+      "index": 109
+    },
+    {
+      "graph": "ca-GrQc.tar.gz",
+      "index": 153
+    },
+    {
+      "graph": "ca-GrQc.tar.gz",
+      "index": 197
+    },
+    {
+      "graph": "ca-GrQc.tar.gz",
+      "index": 240
+    },
+    {
+      "graph": "ca-GrQc.tar.gz",
+      "index": 284
+    },
+    {
+      "graph": "ca-GrQc.tar.gz",
+      "index": 327
+    },
+    {
+      "graph": "ca-GrQc.tar.gz",
+      "index": 371
+    },
+    {
+      "graph": "ca-GrQc.tar.gz",
+      "index": 415
+    },
+    {
+      "graph": "ca-GrQc.tar.gz",
+      "index": 458
+    },
+    {
+      "graph": "ca-GrQc.tar.gz",
+      "index": 502
+    }
+  ],
+  "budgets_seconds": {
+    "clique_per_panel": 30.0,
+    "upper_per_panel": 30.0,
+    "lp_per_call_maximum": 5.0
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "platform": "Linux-6.17.0-1033-oem-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "numerical_threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "interpretation": "Exact clique optimum is not necessarily credit-counter dimension; all final conjunctions verified on 1024 masks",
+  "cpu_affinity": [
+    0
+  ],
+  "ended_utc": "2026-11-28T15:35:52.340029+00:00",
+  "completed_panels": 48,
+  "elapsed_seconds": 5.460327173997939,
+  "historical_protocol_sha256": "eec60888f80010ceef6ceaa896b381c1d98b2285ae24c75a2eab38d8b786c7eb",
+  "historical_script_sha256": "94f2e9bc3b4211a4fda25c11d4c9b92ca812aefcf07131bb189f84ce9e42c83f",
+  "public_script_sha256": "ef6774e45287833754e0ed4feb0177b31823542fb870920febef2e9fa1c26637",
+  "metadata_note": "Execution statistics describe the archived run. Paths and protocol references were normalized for this public package; scientific panel records were not changed."
+}

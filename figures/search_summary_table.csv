@@ -1,0 +1,6 @@
+graph,panels,old_closed,new_closed,improved_uppers,old_max_gap,new_max_gap,old_median_gap,new_median_gap,old_sum_gap,new_sum_gap
+1138-bus,12,7,8,5,4,2,0.0,0.0,15,7
+US Air,12,4,7,5,8,4,1.0,0.0,22,10
+BCS stiffness,12,3,3,7,6,5,2.0,1.0,29,16
+Collaboration,12,2,3,5,11,6,1.5,1.5,37,24
+All panels,48,16,21,22,11,6,1.0,1.0,103,57

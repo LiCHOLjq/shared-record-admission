@@ -1,0 +1,121 @@
+{
+  "graph_description": [
+    {
+      "graph": "1138-bus",
+      "source_graph": "1138_bus.tar.gz",
+      "n": 1138,
+      "undirected_edges": 1458,
+      "degree_mean": 2.562390158172232,
+      "degree_max": 17,
+      "primary_union_min": 20,
+      "primary_union_max": 37,
+      "histogram_buckets_min": 12,
+      "histogram_buckets_max": 17
+    },
+    {
+      "graph": "US Air",
+      "source_graph": "USAir97.tar.gz",
+      "n": 332,
+      "undirected_edges": 2126,
+      "degree_mean": 12.80722891566265,
+      "degree_max": 139,
+      "primary_union_min": 22,
+      "primary_union_max": 208,
+      "histogram_buckets_min": 10,
+      "histogram_buckets_max": 49
+    },
+    {
+      "graph": "BCS stiffness",
+      "source_graph": "bcsstk18.tar.gz",
+      "n": 11948,
+      "undirected_edges": 68571,
+      "degree_mean": 11.478239035821895,
+      "degree_max": 48,
+      "primary_union_min": 10,
+      "primary_union_max": 95,
+      "histogram_buckets_min": 10,
+      "histogram_buckets_max": 43
+    },
+    {
+      "graph": "Collaboration",
+      "source_graph": "ca-GrQc.tar.gz",
+      "n": 5242,
+      "undirected_edges": 14484,
+      "degree_mean": 5.526135062953071,
+      "degree_max": 81,
+      "primary_union_min": 12,
+      "primary_union_max": 106,
+      "histogram_buckets_min": 5,
+      "histogram_buckets_max": 18
+    }
+  ],
+  "search_summary": [
+    {
+      "graph": "1138-bus",
+      "panels": 12,
+      "old_closed": 7,
+      "new_closed": 8,
+      "improved_uppers": 5,
+      "old_max_gap": 4,
+      "new_max_gap": 2,
+      "old_median_gap": 0.0,
+      "new_median_gap": 0.0,
+      "old_sum_gap": 15,
+      "new_sum_gap": 7
+    },
+    {
+      "graph": "US Air",
+      "panels": 12,
+      "old_closed": 4,
+      "new_closed": 7,
+      "improved_uppers": 5,
+      "old_max_gap": 8,
+      "new_max_gap": 4,
+      "old_median_gap": 1.0,
+      "new_median_gap": 0.0,
+      "old_sum_gap": 22,
+      "new_sum_gap": 10
+    },
+    {
+      "graph": "BCS stiffness",
+      "panels": 12,
+      "old_closed": 3,
+      "new_closed": 3,
+      "improved_uppers": 7,
+      "old_max_gap": 6,
+      "new_max_gap": 5,
+      "old_median_gap": 2.0,
+      "new_median_gap": 1.0,
+      "old_sum_gap": 29,
+      "new_sum_gap": 16
+    },
+    {
+      "graph": "Collaboration",
+      "panels": 12,
+      "old_closed": 2,
+      "new_closed": 3,
+      "improved_uppers": 5,
+      "old_max_gap": 11,
+      "new_max_gap": 6,
+      "old_median_gap": 1.5,
+      "new_median_gap": 1.5,
+      "old_sum_gap": 37,
+      "new_sum_gap": 24
+    },
+    {
+      "graph": "All panels",
+      "panels": 48,
+      "old_closed": 16,
+      "new_closed": 21,
+      "improved_uppers": 22,
+      "old_max_gap": 11,
+      "new_max_gap": 6,
+      "old_median_gap": 1.0,
+      "new_median_gap": 1.0,
+      "old_sum_gap": 103,
+      "new_sum_gap": 57
+    }
+  ],
+  "contrast_selection_rule": "Post-review illustrative pair: same graph, same incidence bucket count, same number of nonzero overlap pairs, opposite Hunter decision exactness; minimize relative union-size difference.",
+  "contrast_interpretation": "Descriptive contrast only; other features and capacities differ, so this is not a causal matched experiment."
+}

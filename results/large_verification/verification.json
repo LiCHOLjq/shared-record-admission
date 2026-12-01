@@ -1,0 +1,118 @@
+{
+  "status": "PASS",
+  "completed_utc": "2026-11-28T15:32:55.744611+00:00",
+  "python": "3.11.14",
+  "input_sha256": {
+    "large.json.gz": "e10230ad0c9f18a923edf3c1df3bd5e93b7d29f5e5f821c568bde8b6e720751f",
+    "results.json.gz": "d7d3a927c20bde794860be11e975ca2cb805991c70b0fe91f97c6a898d75f7f6",
+    "large_protocol.md": "5ac13c881fd7e9e6736c27d4bd95cb8206d70085c8ae52c5d04bc3a188f5db94",
+    "inputs/1138_bus.tar.gz": "c746097ff48303b4eeb170cd010283c8eb3d8e8f212132cd91d22228c42c28c2",
+    "inputs/USAir97.tar.gz": "b86617eb5895496373a9abe1b147693bbb569c209660beb2011f0c0a30d63a0d",
+    "inputs/bcsstk18.tar.gz": "ebd14190b838f623f7a3ab9c73ff88badc9f9c084b8f12862891929a7bbb8fc8",
+    "inputs/ca-GrQc.tar.gz": "ded7c817aa5deb5d1f19a6b49fada0376be2f136d40cc62d77b8eb4a63c31fc7"
+  },
+  "counts": {
+    "panels": 41,
+    "exclude_one": 39,
+    "exclude_two": 38,
+    "verified_trades": 364,
+    "reconstructed_backgrounds": 246,
+    "distinct_panel_witness_masks_evaluated": 856
+  },
+  "graphs": [
+    {
+      "graph": "1138_bus.tar.gz",
+      "n": 1138,
+      "eligible_full_panels": 17,
+      "selected_indices": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13,
+        14,
+        16
+      ],
+      "panels": 12,
+      "exclude_one": 12,
+      "exclude_two": 11,
+      "max_lower": 6
+    },
+    {
+      "graph": "USAir97.tar.gz",
+      "n": 332,
+      "eligible_full_panels": 5,
+      "selected_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "panels": 5,
+      "exclude_one": 4,
+      "exclude_two": 4,
+      "max_lower": 4
+    },
+    {
+      "graph": "bcsstk18.tar.gz",
+      "n": 11948,
+      "eligible_full_panels": 186,
+      "selected_indices": [
+        7,
+        23,
+        38,
+        54,
+        69,
+        85,
+        100,
+        116,
+        131,
+        147,
+        162,
+        178
+      ],
+      "panels": 12,
+      "exclude_one": 11,
+      "exclude_two": 11,
+      "max_lower": 9
+    },
+    {
+      "graph": "ca-GrQc.tar.gz",
+      "n": 5242,
+      "eligible_full_panels": 81,
+      "selected_indices": [
+        3,
+        10,
+        16,
+        23,
+        30,
+        37,
+        43,
+        50,
+        57,
+        64,
+        70,
+        77
+      ],
+      "panels": 12,
+      "exclude_one": 12,
+      "exclude_two": 12,
+      "max_lower": 8
+    }
+  ],
+  "scope": "Independent standard-library reconstruction of original matrices, deterministic RCM, selection, all background prefixes, and every retained strongest 64-row trade; complete pairwise clique certificate checked.",
+  "limits": [
+    "Does not rerun the heuristic witness search or establish its completeness.",
+    "Other local lower bounds are recorded but their unretained witnesses are not independently certified.",
+    "A verified lower bound of one does not establish single-counter feasibility.",
+    "No 64-variable truth table or global upper bound is constructed.",
+    "Matrix digests are cross-checked against the frozen primary record; this is consistency, not external authentication."
+  ],
+  "historical_verifier_sha256": "36fb30b46b1c17870c2304bdf3cd735c19b84655a64eb64e04c95b5875575196"
+}

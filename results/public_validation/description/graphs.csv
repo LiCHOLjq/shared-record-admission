@@ -1,0 +1,5 @@
+graph,n,undirected_edges,isolated_vertices,matrix_stored_entries,matrix_nonzero_stored_entries,matrix_nonzero_diagonal_entries,matrix_market_field,matrix_market_symmetry,degree_min,degree_median,degree_mean,degree_max,closed_footprint_min,closed_footprint_median,closed_footprint_mean,closed_footprint_max
+1138_bus.tar.gz,1138,1458,0,2596,2596,1138,real,symmetric,1,2.0,2.562390158172232,17,2,3.0,3.562390158172232,18
+USAir97.tar.gz,332,2126,0,2126,2126,0,real,symmetric,1,5.0,12.80722891566265,139,2,6.0,13.80722891566265,140
+bcsstk18.tar.gz,11948,68571,734,80519,80519,11948,real,symmetric,0,11.0,11.478239035821895,48,1,12.0,12.478239035821895,49
+ca-GrQc.tar.gz,5242,14484,1,14496,14496,12,pattern,symmetric,0,3.0,5.526135062953071,81,1,4.0,6.526135062953071,82

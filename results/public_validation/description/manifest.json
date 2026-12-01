@@ -1,0 +1,46 @@
+{
+  "analysis_status": "post_review_exploratory",
+  "completed_utc": "2026-12-01T10:00:31.713683+00:00",
+  "python": "3.11.14",
+  "script_sha256": "7a97c3754a8a4fb3e155c41b661ff7e1052fd20cf09797465d31c1bec2dc8b8b",
+  "support_module_sha256": "a9a6e6cef6805c2412194e0d250e56d4001fa5e13f92715569cf990d3e96343d",
+  "input_sha256": {
+    "results.json.gz": "d7d3a927c20bde794860be11e975ca2cb805991c70b0fe91f97c6a898d75f7f6",
+    "inputs/1138_bus.tar.gz": "c746097ff48303b4eeb170cd010283c8eb3d8e8f212132cd91d22228c42c28c2",
+    "inputs/USAir97.tar.gz": "b86617eb5895496373a9abe1b147693bbb569c209660beb2011f0c0a30d63a0d",
+    "inputs/bcsstk18.tar.gz": "ebd14190b838f623f7a3ab9c73ff88badc9f9c084b8f12862891929a7bbb8fc8",
+    "inputs/ca-GrQc.tar.gz": "ded7c817aa5deb5d1f19a6b49fada0376be2f136d40cc62d77b8eb4a63c31fc7"
+  },
+  "graphs": 4,
+  "primary_panels": 48,
+  "independently_recomputed_masks": 49152,
+  "totals": {
+    "feasible_requests": 13020,
+    "trade_refusal_lower": 753,
+    "additive_refusals": 4608,
+    "hunter_refusals": 122
+  },
+  "definitions": {
+    "degree": "Symmetrized, nonzero off-diagonal neighbors; self record excluded from degree.",
+    "full_union": "Distinct records in the union of ten cold-cache closed-neighborhood footprints.",
+    "record_multiplicity": "Number of selected rows requiring each record, counted over unique records.",
+    "duplication_factor": "Sum of ten singleton footprint sizes divided by full_union; equals mean record multiplicity.",
+    "incidence_histogram_buckets": "Number of distinct nonempty ten-row incidence masks with positive record count.",
+    "pair_overlap": "Intersection size across all45 unordered row pairs, including zero overlaps.",
+    "pair_jaccard": "Intersection/union across all45 unordered pairs.",
+    "overlap_graph_edge_density": "Fraction of all45 unordered row pairs with nonempty overlap; overlap magnitudes also reported separately.",
+    "laminar_footprints": "Every row pair has disjoint footprints, or one footprint is a subset of the other.",
+    "hunter_exact_load": "Occupancy equality evaluated on all1024 masks, distinct from binary admission equality at capacity.",
+    "refusal_rates": "Conditional on feasible masks in each primary panel; trade rate is a lower bound.",
+    "coefficient_bits": "Unsigned integer magnitude bit length with zero assigned one bit; weights and thresholds reported separately.",
+    "packed_uniform_parameter_payload_bits": "Number of weights plus thresholds times largest unsigned bit width. Idealized payload only, not Python object memory, runtime state, array headers, or observed storage.",
+    "rank_correlations": "Pearson correlation of mean ranks for ties; null if either rank vector is constant. Three chosen exploratory relations, reported pooled and separately for each graph; no significance tests."
+  },
+  "limitations": [
+    "Four graphs and deterministic selections do not support population-level estimates.",
+    "Pooled correlations can reflect graph identity and other confounding.",
+    "The lower-bound outcome includes heuristic search strength and is not exact dimension on unresolved panels.",
+    "Input hashes establish consistency with frozen records, not external authenticity.",
+    "No new graph sampling, new cache condition, new budget, or new scientific hypothesis test is performed."
+  ]
+}

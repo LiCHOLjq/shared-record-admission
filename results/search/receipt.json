@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "panels": 48,
+  "protocol_sha256": "9031af1dde7567119b551064aab1f7f5a836fecdfeb161e3fa7faaadffe1319e",
+  "elapsed_seconds": 5.460327173997939,
+  "clique_completed": 48,
+  "clique_timeouts": 0,
+  "upper_timeouts": 0,
+  "lower_improved": 0,
+  "upper_improved": 22,
+  "exact_before": 16,
+  "exact_after": 21,
+  "all_final_certificates_verified": true,
+  "outputs": {
+    "results.json": "0295301382d7c750a748f5a5362e1fa7c6e9c97e11ca9ebc29872bf9fb1086a0",
+    "summary.csv": "cc17564963d965c78a58e7b2e3e53eb3b509710e806b384c75ee11606bb957e2",
+    "panels.jsonl": "ef5e35fd17b6166bc218921b452c4dd8232631b515bb4a1ce963b36fa3e5663e"
+  },
+  "historical_protocol_sha256": "eec60888f80010ceef6ceaa896b381c1d98b2285ae24c75a2eab38d8b786c7eb"
+}

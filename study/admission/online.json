@@ -1,0 +1,8 @@
+{
+ "cells": 48,
+ "admission_transitions": 130200,
+ "hunter_decisions": 49152,
+ "hunter_false_denials": 122,
+ "seconds": 0.48251297100000556,
+ "inputs_sha256": "d7d3a927c20bde794860be11e975ca2cb805991c70b0fe91f97c6a898d75f7f6"
+}

@@ -1,0 +1,103 @@
+{
+  "package": "shared-record-admission",
+  "purpose": "Public code and derived scientific records; no manuscript or internal review documents.",
+  "frozen_primary_sha256": "d7d3a927c20bde794860be11e975ca2cb805991c70b0fe91f97c6a898d75f7f6",
+  "frozen_large_sha256": "e10230ad0c9f18a923edf3c1df3bd5e93b7d29f5e5f821c568bde8b6e720751f",
+  "scientific_data_preservation": "Original primary/large gzip files and search per-panel records preserved without scientific-field changes.",
+  "metadata_changes": [
+    {
+      "public_file": "supplementary/protocol_search.md",
+      "source_sha256": "eec60888f80010ceef6ceaa896b381c1d98b2285ae24c75a2eab38d8b786c7eb",
+      "public_sha256": "9031af1dde7567119b551064aab1f7f5a836fecdfeb161e3fa7faaadffe1319e",
+      "change": "Internal identifier/version label removed; public execution explanation added; search rules unchanged."
+    },
+    {
+      "public_file": "supplementary/strong_search.py",
+      "source_sha256": "94f2e9bc3b4211a4fda25c11d4c9b92ca812aefcf07131bb189f84ce9e42c83f",
+      "public_sha256": "ef6774e45287833754e0ed4feb0177b31823542fb870920febef2e9fa1c26637",
+      "change": "Packaging paths and public-facing metadata only; algorithm unchanged."
+    },
+    {
+      "public_file": "supplementary/verify_large.py",
+      "source_sha256": "36fb30b46b1c17870c2304bdf3cd735c19b84655a64eb64e04c95b5875575196",
+      "public_sha256": "a9a6e6cef6805c2412194e0d250e56d4001fa5e13f92715569cf990d3e96343d",
+      "change": "Packaging paths and public-facing metadata only; algorithm unchanged."
+    },
+    {
+      "public_file": "supplementary/verify_search_results.py",
+      "source_sha256": "e81ab408221f89faa6864fe3d17213c3ef0aeb0b212e81d4e25980e2db9743ed",
+      "public_sha256": "e81ab408221f89faa6864fe3d17213c3ef0aeb0b212e81d4e25980e2db9743ed",
+      "change": "Packaging paths and public-facing metadata only; algorithm unchanged."
+    },
+    {
+      "public_file": "supplementary/describe_instances.py",
+      "source_sha256": "7a97c3754a8a4fb3e155c41b661ff7e1052fd20cf09797465d31c1bec2dc8b8b",
+      "public_sha256": "7a97c3754a8a4fb3e155c41b661ff7e1052fd20cf09797465d31c1bec2dc8b8b",
+      "change": "Packaging paths and public-facing metadata only; algorithm unchanged."
+    },
+    {
+      "public_file": "supplementary/protocol_clarification.md",
+      "source_sha256": "30faa1573cf01b1ec458a51f21c4e43b018bc35462f2bd6f1752919315c0d617",
+      "public_sha256": "85797b3ba2707c596fa2d7d5a613b4e904b2d558da836019d7a366883c77d200",
+      "change": "Packaging paths and public-facing metadata only; algorithm unchanged."
+    },
+    {
+      "public_file": "results/search/results.json",
+      "source_sha256": "4aaaaf9469192a9e091f7547c0e9cbb2b7d21c54ec633b00a0ff7eda79f7c5e9",
+      "public_sha256": "0295301382d7c750a748f5a5362e1fa7c6e9c97e11ca9ebc29872bf9fb1086a0",
+      "change": "Only protocol/path/digest provenance metadata normalized; scientific values and run timings retained."
+    },
+    {
+      "public_file": "results/search/manifest.json",
+      "source_sha256": "957232bb82701e254c9b26694fac02306a3139888d5eb6b9f84d601af14b947e",
+      "public_sha256": "830140b5c7033eaf3727adab1b60631fe659a2d3ed9c0226831cb0062465c543",
+      "change": "Only protocol/path/digest provenance metadata normalized; scientific values and run timings retained."
+    },
+    {
+      "public_file": "results/search/receipt.json",
+      "source_sha256": "acd6a7f0623a73e48c1461c8ffbe46f8cd6d52cb0c9cb31350af6859fb90b0f4",
+      "public_sha256": "e5e538280032dfd35f340d03257f3b43b50b05ba199774dd1f745befc287650a",
+      "change": "Only protocol/path/digest provenance metadata normalized; scientific values and run timings retained."
+    },
+    {
+      "public_file": "results/description/manifest.json",
+      "source_sha256": "0b9a0c8f6326b7ec159d078b5fe9ae4b3870aa0dd588b2d21d94bbe7e0c13dc4",
+      "public_sha256": "35079005c8b5205caf3ad39b4f55482d69d72d5a946b854fc77ec6e8c49bd0ed",
+      "change": "Original execution code hashes labeled historical; scientific fields unchanged."
+    },
+    {
+      "public_file": "results/large_verification/verification.json",
+      "source_sha256": "bb367f0e1eb6ad9ad532f95293223991dc481d00a8c10c5ff60a7f157f89d231",
+      "public_sha256": "67b7ea7cd9712301ad5defc0f53d18ad0c7320941cba91a043fc2b0bf0afb499",
+      "change": "Original execution code hashes labeled historical; scientific fields unchanged."
+    },
+    {
+      "public_file": "results/search_verification/verification.json",
+      "source_sha256": "b7a2ee27723428b8cf68a686971f47c01e955b961f13546a746eb11f7f831760",
+      "public_sha256": "91a1deac2c3d01182063012068bad3b918d1ccae7b45ca9ca4f1b618d1bdb9a7",
+      "change": "Original execution code hashes labeled historical; scientific fields unchanged."
+    },
+    {
+      "public_file": "scripts/plot_results.py",
+      "source_sha256": "634eb38b6d388c6193ba33d7ab657c046a40424cedc3bebe82beb49690e8b1ea",
+      "public_sha256": "77e1fb5899642972a4067f9a753231fb3b86019fe6b872cbaac0e4f2312fff2e",
+      "change": "Packaging paths and public-facing metadata only; algorithm unchanged."
+    },
+    {
+      "public_file": "scripts/plot_supplement.py",
+      "source_sha256": "dd69fe4d36438db41f10558b6b377fc364a94d6e9f9a39cf56d7fb1f3783b1f7",
+      "public_sha256": "09a4a5fa63993f256f379599c1745b5f50748cba6f5c37084baadff8bafedb51",
+      "change": "Packaging paths and public-facing metadata only; algorithm unchanged."
+    },
+    {
+      "public_file": "study/reproduce.py",
+      "source_sha256": "e4c98a5a26859d159ce19cb08a9bd73ad2bf8652a7ebff04dfb6e7dd895f37e2",
+      "public_sha256": "1a4803087de493aa5d733290087dfbca242550e5b767f35bfcadec6c5e735e66",
+      "change": "Packaging paths and public-facing metadata only; algorithm unchanged."
+    }
+  ],
+  "historical_search_protocol_sha256": "eec60888f80010ceef6ceaa896b381c1d98b2285ae24c75a2eab38d8b786c7eb",
+  "public_search_protocol_sha256": "9031af1dde7567119b551064aab1f7f5a836fecdfeb161e3fa7faaadffe1319e",
+  "input_distribution": "Third-party archives omitted; official download URLs and exact archived digests supplied.",
+  "licensing": "No new license is asserted; consult RIGHTS.md."
+}
